@@ -1,7 +1,7 @@
-const container = document.getElementById('A');
+const c = document.getElementById('A');
 const maDiv = document.createElement('div');
 maDiv.classList.add('js-div');
-container.appendChild(maDiv);
+c.appendChild(maDiv);
 const monParagraphe = document.createElement('p');
 monParagraphe.textContent = 'Ceci est un paragraphe';   
 maDiv.appendChild(monParagraphe);
