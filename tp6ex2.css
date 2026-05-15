@@ -1,0 +1,80 @@
+body {
+    background-color: #3987ba;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    font-family: sans-serif;
+}
+.A {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 380px;
+}
+h2 {
+    color: #19171a;
+    text-align: center;
+    margin-top: 0;
+}
+#todo-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #f2efef;
+    border-radius: 6px;
+    outline: none;
+}
+input:focus {
+    border-color: #901a1a;
+}
+button[type="submit"] {
+    background-color: #191819;              
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#todo-list {
+    list-style: none;
+    padding: 0;
+}
+li {
+    background: white;
+    border: 1px solid #901a1a;
+    padding: 12px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+}
+.completed-text {
+    text-decoration: line-through;
+    color: #2f6485;
+}
+.btn-group {
+    display: flex;
+    gap: 5px;
+}
+.btn-done {
+    background-color: #161416;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-delete {
+    background-color: #110808;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
